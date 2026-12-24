@@ -247,10 +247,6 @@ ul { list-style: none; }
   user-select: none;
 }
 
-.hero-kicker {
-  font-size: .62rem; letter-spacing: .18em; text-transform: uppercase;
-  color: var(--ink-3); margin: 0 0 14px;
-}
 .hero-lede {
   font-size: clamp(1.05rem, 1.35vw, 1.22rem);
   line-height: 1.5; color: rgba(245, 245, 244, .82);
