@@ -295,6 +295,7 @@ ul { list-style: none; }
   background: linear-gradient(90deg, var(--line), transparent);
 }
 .sec-head h2 { font-size: clamp(1.85rem, 4vw, 3.15rem); text-wrap: balance; }
+.sec-head--bare { margin-bottom: clamp(26px, 3vw, 40px); }
 .sec-note { margin-top: 4px; color: var(--ink-2); font-size: 1rem; max-width: 58ch; }
 
 .inline-link {
