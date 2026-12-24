@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exelyn — Pengembang perangkat lunak Android, web, dan sistem</title>
+<meta name="description" content="Portofolio pribadi Exelyn: aplikasi Android, antarmuka web, dan perkakas sistem. Termasuk Lyn, bahasa pemrograman dengan kontrak bawaan, dan Exelyn Gate, firewall untuk lalu lintas model bahasa.">
+<meta name="theme-color" content="#08080A">
+<meta property="og:title" content="Exelyn — Pengembang perangkat lunak">
+<meta property="og:description" content="Aplikasi Android, antarmuka web, dan perkakas sistem. Dirancang dan dibangun dari nol, lalu dirilis dengan catatan versi.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308080A'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial' font-size='20' font-weight='700' fill='%23F5F5F4' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#tentang">Lewati ke isi</a>
+
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="Exelyn Research, kembali ke atas">EXELYN RESEARCH</a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#kemampuan">Kemampuan</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#riset">Riset</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <a class="btn btn-outline btn-sm topbar-cta" href="https://ig.me/m/nazlvyn" target="_blank" rel="noopener">Hubungi</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#tentang">Tentang</a>
+    <a href="#kemampuan">Kemampuan</a>
+    <a href="#proyek">Proyek</a>
+    <a href="#riset">Riset</a>
+    <a href="#kontak">Kontak</a>
+    <a class="mobile-cta" href="https://ig.me/m/nazlvyn" target="_blank" rel="noopener">DM Instagram</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="room" aria-hidden="true">
+      <div class="room-light"></div>
+      <div class="room-floor"></div>
+      <div class="room-wash"></div>
+    </div>
+
+    <div class="hero-inner">
+      <h1 class="hero-name" data-depth="0.14">Exelyn</h1>
+
+      <div class="hero-copy">
+        <p class="hero-lede reveal" data-delay="1">Aplikasi Android, antarmuka web, dan kompiler sendiri: Lyn menolak menjalankan fungsi yang melanggar kontraknya.</p>
+        <ul class="hero-facts reveal" data-delay="2">
+          <li><strong>18</strong><span>repositori publik</span></li>
+          <li><strong>16</strong><span>rilis Lyndex</span></li>
+          <li><strong>58/58</strong><span>uji Lyn lulus</span></li>
+        </ul>
+        <div class="hero-actions reveal" data-delay="3">
+          <a class="btn btn-solid" href="#proyek">Lihat proyek
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://ig.me/m/nazlvyn" target="_blank" rel="noopener">Hubungi saya</a>
+        </div>
+      </div>
+
+      <aside class="hero-aside reveal" data-delay="2" aria-label="Ringkasan singkat">
+        <p class="aside-label mono">Saat ini</p>
+        <div class="aside-card">
+          <span class="card-label mono">Rilis terbaru</span>
+          <span class="card-value">Lyn v1.3.0</span>
+          <span class="card-note mono">Kompiler 459 KB · 58 uji</span>
+        </div>
+        <div class="aside-card">
+          <span class="card-label mono">GitHub</span>
+          <span class="card-value">EXELYN404</span>
+          <span class="card-note mono">18 repo · 2 akun</span>
+        </div>
+        <div class="aside-card">
+          <span class="card-label mono">Status</span>
+          <span class="card-value">Terbuka untuk proyek</span>
+          <span class="card-note mono">Indonesia · WIB (UTC+7)</span>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- ============ TENTANG ============ -->
+  <section class="section" id="tentang">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow"><span class="num">01</span>Tentang</p>
+        <h2>Dari rancangan sampai rilis.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-prose reveal">
+          <p class="lead">Nama saya Exelyn. Perangkat lunak yang saya tulis bisa diperiksa: kode terbuka, uji yang benar-benar dijalankan, rilis bertanda tangan.</p>
+          <p><strong>Aplikasi Android</strong> dibangun dengan Kotlin dan Jetpack Compose; Lyndex dan EXCODE termasuk di dalamnya. <strong>Antarmuka web</strong> dengan TypeScript dan React, seperti studio portofolio yang berjalan sepenuhnya di peramban tanpa server. Dan <strong>perkakas sistem</strong>: C, Python, serta Lyn — bahasa pemrograman yang saya kembangkan dan kini menjadi fondasi dua proyek lain.</p>
+          <p>Karya saya terbit di dua tempat. Akun pribadi <a class="inline-link" href="https://github.com/EXELYN404" target="_blank" rel="noopener">EXELYN404</a> untuk produk yang saya kembangkan, dan organisasi <a class="inline-link" href="https://github.com/Exelyn-Research" target="_blank" rel="noopener">Exelyn Research</a> untuk proyek yang cakupannya lebih besar: bahasa pemrograman, keamanan lalu lintas model, dan protokol.</p>
+          <p>Ruang lingkup ditulis sebelum pekerjaan dimulai. Kode diserahkan di repositori atas nama Anda sejak hari pertama. Setiap rilis punya catatan versi yang bisa diperiksa.</p>
+        </div>
+
+        <aside class="about-side reveal" data-delay="1">
+          <dl class="facts">
+            <div><dt>Basis kerja</dt><dd>Indonesia · WIB (UTC+7)</dd></div>
+            <div><dt>Mulai menulis</dt><dd>April 2025 — repo publik pertama</dd></div>
+            <div><dt>Fokus</dt><dd>Android, web, sistem</dd></div>
+            <div><dt>Status</dt><dd class="is-open">Terbuka untuk proyek</dd></div>
+          </dl>
+          <p class="side-note">Tiga berkas, 51 KB: index.html, styles.css, app.js. Tanpa framework, tanpa pelacak.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ KEMAMPUAN ============ -->
+  <section class="section" id="kemampuan">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow"><span class="num">02</span>Kemampuan</p>
+        <h2>Perkakas, beserta proyek yang memakainya.</h2>
+        <p class="sec-note">Setiap kelompok menunjuk ke repo tempat kode itu dipakai. Bukan kumpulan logo.</p>
+      </div>
+
+      <div class="skills">
+        <article class="skill reveal">
+          <div class="skill-top">
+            <span class="skill-num mono">01</span>
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>
+          </div>
+          <h3>Android</h3>
+          <p class="skill-desc">Aplikasi asli, bukan pembungkus situs. Login, basis data, notifikasi latar belakang, dan rilis bertanda tangan.</p>
+          <ul class="chips">
+            <li>Kotlin</li><li>Jetpack Compose</li><li>WebView</li><li>WorkManager</li><li>ACP stdio</li>
+          </ul>
+          <p class="skill-proof">Dipakai di <a href="https://github.com/EXELYN404/Lyndex" target="_blank" rel="noopener">Lyndex</a>, <a href="https://github.com/EXELYN404/excode" target="_blank" rel="noopener">EXCODE</a></p>
+        </article>
+
+        <article class="skill reveal" data-delay="1">
+          <div class="skill-top">
+            <span class="skill-num mono">02</span>
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>
+          </div>
+          <h3>Web</h3>
+          <p class="skill-desc">Antarmuka tanpa framework berat. Dari halaman statis sampai aplikasi satu-halaman dengan modul WebAssembly.</p>
+          <ul class="chips">
+            <li>TypeScript</li><li>React Router</li><li>Vite</li><li>HTML/CSS</li><li>WASM</li>
+          </ul>
+          <p class="skill-proof">Dipakai di <a href="https://exelyn-research.github.io/lyn-portfolio/" target="_blank" rel="noopener">lyn-portfolio</a>, <a href="https://github.com/EXELYN404/exelyn-ai-canvas" target="_blank" rel="noopener">AI Canvas</a></p>
+        </article>
+
+        <article class="skill reveal" data-delay="2">
+          <div class="skill-top">
+            <span class="skill-num mono">03</span>
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/><path d="M13.5 4l-3 16"/></svg>
+          </div>
+          <h3>Sistem &amp; bahasa</h3>
+          <p class="skill-desc">Kompiler, tata bahasa, dan biner native. Membangun bahasa pemrograman mengubah cara saya membaca kode orang lain.</p>
+          <ul class="chips">
+            <li>C11</li><li>Lyn 1.3</li><li>Rust</li><li>tree-sitter</li><li>ASan</li>
+          </ul>
+          <p class="skill-proof">Dipakai di <a href="https://github.com/Exelyn-Research/lyn-lang" target="_blank" rel="noopener">lyn-lang</a>, <a href="https://github.com/Exelyn-Research/tree-sitter-lyn" target="_blank" rel="noopener">tree-sitter-lyn</a></p>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill-top">
+            <span class="skill-num mono">04</span>
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
+          </div>
+          <h3>Backend &amp; data</h3>
+          <p class="skill-desc">Basis data relasional dengan aturan akses di level baris, plus protokol untuk menghubungkan alat ke model.</p>
+          <ul class="chips">
+            <li>PostgreSQL</li><li>Supabase</li><li>RLS</li><li>JSON-RPC 2.0</li><li>MCP</li>
+          </ul>
+          <p class="skill-proof">Dipakai di <a href="https://github.com/Exelyn-Research/lyn-mcp" target="_blank" rel="noopener">lyn-mcp</a>, <a href="https://github.com/Exelyn-Research/lyn-supabase" target="_blank" rel="noopener">lyn-supabase</a></p>
+        </article>
+
+        <article class="skill reveal" data-delay="1">
+          <div class="skill-top">
+            <span class="skill-num mono">05</span>
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M6 9l3 3-3 3M12.5 15h5"/></svg>
+          </div>
+          <h3>Python &amp; otomasi</h3>
+          <p class="skill-desc">Alat baris perintah dan antarmuka terminal untuk pekerjaan berulang — termasuk agen yang memverifikasi hasil kerjanya sendiri.</p>
+          <ul class="chips">
+            <li>Python</li><li>TUI</li><li>Node 20</li><li>Orkestrasi</li>
+          </ul>
+          <p class="skill-proof">Dipakai di <a href="https://github.com/EXELYN404/exelyn-babu" target="_blank" rel="noopener">EXELYN Babu</a>, <a href="https://github.com/EXELYN404/exelyn-airdrop-agent" target="_blank" rel="noopener">airdrop-agent</a></p>
+        </article>
+
+        <article class="skill reveal" data-delay="2">
+          <div class="skill-top">
+            <span class="skill-num mono">06</span>
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+          </div>
+          <h3>Operasional</h3>
+          <p class="skill-desc">Rilis yang bisa diperiksa: CI, penandatanganan, dan checksum untuk setiap berkas yang dibagikan.</p>
+          <ul class="chips">
+            <li>GitHub Actions</li><li>Vercel</li><li>Cloudflare Worker</li><li>SHA-256</li>
+          </ul>
+          <p class="skill-proof">Dipakai di <a href="https://github.com/EXELYN404/Lyndex/releases" target="_blank" rel="noopener">rilis Lyndex</a>, <a href="https://github.com/Exelyn-Research/exelyn-gate" target="_blank" rel="noopener">Exelyn Gate</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROYEK ============ -->
+  <section class="section section--work" id="proyek">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow"><span class="num">03</span>Proyek</p>
+        <h2>Lima proyek yang bisa Anda periksa sendiri.</h2>
+        <p class="sec-note">Lima dari 18 repositori publik. Setiap kartu menuju kode aslinya, bukan tangkapan layar.</p>
+      </div>
+
+      <div class="works">
+        <article class="work reveal">
+          <div class="work-body">
+            <p class="work-index mono">01</p>
+            <h3><a href="https://github.com/Exelyn-Research/lyn-lang" target="_blank" rel="noopener">Lyn</a></h3>
+            <p class="work-tag">Bahasa pemrograman sistem dengan kontrak bawaan.</p>
+            <p class="work-desc">Kompiler 459 KB yang menolak menjalankan fungsi bila kontraknya dilanggar. Menargetkan Linux dan macOS, x86_64 maupun ARM64.</p>
+            
+          </div>
+          <div class="work-side">
+            <ul class="work-meta mono">
+            <li>C11</li><li>v1.3.0</li><li>58/58 uji</li><li>ASan 48/48</li><li>Apache-2.0</li>
+            </ul>
+            <a class="work-link" href="https://github.com/Exelyn-Research/lyn-lang" target="_blank" rel="noopener">Repositori
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14L14 6M14 6H8M14 6v6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="work reveal" data-delay="1">
+          <div class="work-body">
+            <p class="work-index mono">02</p>
+            <h3><a href="https://github.com/Exelyn-Research/exelyn-gate" target="_blank" rel="noopener">Exelyn Gate</a></h3>
+            <p class="work-tag">Firewall deterministik untuk lalu lintas model bahasa.</p>
+            <p class="work-desc">Satu batas untuk semua permintaan: autentikasi, pembatasan laju, kebijakan yang menolak secara default, lalu catatan audit berantai SHA-256. Ditulis dengan Lyn, dikompilasi menjadi satu biner kecil.</p>
+            
+          </div>
+          <div class="work-side">
+            <ul class="work-meta mono">
+            <li>Lyn</li><li>Biner tunggal</li><li>Hash-chain</li><li>Fail-closed</li>
+            </ul>
+            <a class="work-link" href="https://github.com/Exelyn-Research/exelyn-gate" target="_blank" rel="noopener">Repositori
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14L14 6M14 6H8M14 6v6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="work work--shot reveal">
+          <figure class="work-shot">
+            <img src="assets/work-lyndex.webp" width="780" height="1688" alt="Tangkapan layar Lyndex: linimasa foto dengan navigasi bawah" loading="lazy">
+          </figure>
+          <div class="work-body">
+            <p class="work-index mono">03</p>
+            <h3><a href="https://github.com/EXELYN404/Lyndex" target="_blank" rel="noopener">Lyndex</a></h3>
+            <p class="work-tag">Klien foto Fediverse bernuansa monokrom.</p>
+            <p class="work-desc">Enam belas rilis publik dengan APK bertanda tangan dan checksum. Pesan langsung, permainan bergiliran realtime, notifikasi latar belakang, dan panel moderasi.</p>
+            <ul class="work-meta mono">
+              <li>Kotlin</li><li>Compose</li><li>Supabase</li><li>16 rilis</li>
+            </ul>
+            <a class="work-link" href="https://lyndex-download.vercel.app/" target="_blank" rel="noopener">Halaman unduh
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14L14 6M14 6H8M14 6v6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="work work--shot work--wide reveal" data-delay="1">
+          <figure class="work-shot">
+            <img src="assets/work-excode.webp" width="1365" height="721" alt="Tangkapan layar EXCODE: penyunting kode dengan penjelajah berkas dan terminal" loading="lazy">
+          </figure>
+          <div class="work-body">
+            <p class="work-index mono">04</p>
+            <h3><a href="https://github.com/EXELYN404/excode" target="_blank" rel="noopener">EXCODE</a></h3>
+            <p class="work-tag">Ruang kerja kode untuk Android, dibangun di atas inti Lyn.</p>
+            <p class="work-desc">Penyunting, terminal, dan agen dalam satu aplikasi yang berjalan lokal. Mesin agen berkomunikasi lewat ACP stdio; inti Lyn 1.3 dipakai ulang dari proyek bahasa.</p>
+            <ul class="work-meta mono">
+              <li>Kotlin</li><li>Compose</li><li>v1.1.0</li><li>ACP stdio</li>
+            </ul>
+            <a class="work-link" href="https://github.com/EXELYN404/excode" target="_blank" rel="noopener">Repositori
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14L14 6M14 6H8M14 6v6"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="work work--shot work--wide reveal">
+          <figure class="work-shot">
+            <img src="assets/work-babu.webp" width="1012" height="554" alt="Tangkapan layar TUI EXELYN Agent: panel sesi, status model, dan maskot di sisi kanan" loading="lazy">
+          </figure>
+          <div class="work-body">
+            <p class="work-index mono">05</p>
+            <h3><a href="https://github.com/EXELYN404/exelyn-babu" target="_blank" rel="noopener">EXELYN Babu</a></h3>
+            <p class="work-tag">Agen koding di terminal yang membuktikan pekerjaannya.</p>
+            <p class="work-desc">Rencanakan, bangun, verifikasi, lalu lanjutkan dari satu antarmuka terminal. Berjalan di desktop, Termux, atau lewat SSH tanpa antarmuka grafis.</p>
+            <ul class="work-meta mono">
+              <li>Python</li><li>TUI</li><li>Node 20</li><li>MIT</li>
+            </ul>
+            <a class="work-link" href="https://github.com/EXELYN404/exelyn-babu" target="_blank" rel="noopener">Repositori
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14L14 6M14 6H8M14 6v6"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div class="works-more reveal">
+        <p class="works-more-label mono">Proyek lain</p>
+        <ul class="mini-list">
+          <li><a href="https://github.com/Exelyn-Research/lyn-mcp" target="_blank" rel="noopener">lyn-mcp</a><span>Server MCP dengan kontrak, di atas JSON-RPC 2.0</span></li>
+          <li><a href="https://exelyn-research.github.io/lyn-portfolio/" target="_blank" rel="noopener">lyn-portfolio</a><span>Studio portofolio di peramban, inti validasi WebAssembly</span></li>
+          <li><a href="https://github.com/Exelyn-Research/tree-sitter-lyn" target="_blank" rel="noopener">tree-sitter-lyn</a><span>Tata bahasa Lyn untuk penyunting kode</span></li>
+          <li><a href="https://github.com/Exelyn-Research/lyn-supabase" target="_blank" rel="noopener">lyn-supabase</a><span>Klien Supabase untuk Lyn, kontrak terverifikasi</span></li>
+          <li><a href="https://github.com/EXELYN404/exelyn-ai-canvas" target="_blank" rel="noopener">EXELYN AI Canvas</a><span>Antarmuka ruang kerja agen, React Router dan Cloudflare Worker</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RISET ============ -->
+  <section class="section section--research" id="riset">
+    <div class="container">
+      <div class="research-grid">
+        <div class="research-copy reveal">
+          <p class="eyebrow"><span class="num">04</span>Exelyn Research</p>
+          <h2>Bahasa, firewall, dan protokol — bukan aplikasi.</h2>
+          <p>Proyek di sini berjalan bertahun-tahun, bukan beberapa minggu: kompiler Lyn beserta bahasa pemrogramannya, Exelyn Gate untuk lalu lintas model bahasa, protokol yang menghubungkan alat ke model, dan eksperimen antarmuka.</p>
+          <p>Seluruh repositori di dalamnya dapat dibaca publik. Lisensi, catatan rilis, dan berkas uji ikut disertakan.</p>
+          <a class="btn btn-outline" href="https://github.com/Exelyn-Research" target="_blank" rel="noopener">Buka organisasi
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14L14 6M14 6H8M14 6v6"/></svg>
+          </a>
+        </div>
+
+        <div class="research-side reveal" data-delay="1">
+          <div class="research-stats">
+            <div><strong>10</strong><span class="mono">repositori publik</span></div>
+            <div><strong>1</strong><span class="mono">bahasa dan kompiler</span></div>
+            <div><strong>459<span class="unit">KB</span></strong><span class="mono">biner kompiler Lyn</span></div>
+            <div><strong>58/58</strong><span class="mono">uji Lyn lulus</span></div>
+          </div>
+          <ul class="research-list mono">
+            <li><span>Lyn</span><span>v1.3.0</span></li>
+            <li><span>Exelyn Gate</span><span>biner tunggal</span></li>
+            <li><span>lyn-mcp</span><span>JSON-RPC 2.0</span></li>
+            <li><span>lyn-portfolio</span><span>WASM</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ KONTAK ============ -->
+  <section class="section section--contact" id="kontak">
+    <div class="container">
+      <p class="eyebrow reveal"><span class="num">05</span>Kontak</p>
+      <ul class="contact-list reveal" data-delay="1">
+        <li><a href="https://github.com/EXELYN404" target="_blank" rel="noopener"><span class="mono">GitHub</span><span>EXELYN404</span></a></li>
+        <li><a href="https://github.com/Exelyn-Research" target="_blank" rel="noopener"><span class="mono">GitHub</span><span>Exelyn Research</span></a></li>
+        <li><a href="https://instagram.com/nazlvyn" target="_blank" rel="noopener"><span class="mono">Instagram</span><span>@nazlvyn</span></a></li>
+        <li><a href="https://www.linkedin.com/in/exelyn-research-425755457/" target="_blank" rel="noopener"><span class="mono">LinkedIn</span><span>Exelyn Research</span></a></li>
+        <li><a href="https://medium.com/@exelynresearch" target="_blank" rel="noopener"><span class="mono">Medium</span><span>@exelynresearch</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p>Exelyn — pengembang perangkat lunak.<br><span class="mono">Indonesia · WIB (UTC+7)</span></p>
+    </div>
+    <p class="footer-note mono">index.html · styles.css · app.js · <span id="year">2026</span></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
